@@ -8,7 +8,7 @@ import {
   getTask,
   updateTasks,
   deleteTasks
-} from "./src/services/tasks";
+} from "../services/tasks";
 
 function Dashboard() {
   const { user, logout } = useAuth();
@@ -28,7 +28,7 @@ function Dashboard() {
 
   // Fetch Tasks
   useEffect(() => {
-    async function fetchTasks(); {
+    async function fetchTasks() {
       try {
         const data = await getTasks();
         setTasks(data);
@@ -42,7 +42,7 @@ function Dashboard() {
     fetchTasks();
   }, []);
 
-  async function handleCreateTask(e) => {
+  async function handleCreateTask(e) {
     e.preventDefault();
 
     try {

@@ -2,7 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router';
 
-import { AuthProvider } from './compoentns/AuthContext';
+import { AuthProvider } from './components/AuthContext';
 
 import App from './App';
 import './index.css';
